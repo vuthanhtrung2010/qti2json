@@ -1,0 +1,3 @@
+# Introduction
+
+This tool is for converting QTI v1.2 for assessment questions into JSON format of Listening exercises in HSGS. Maybe it can be extended to support other types of questions in the future...
